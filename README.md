@@ -1,6 +1,8 @@
-# Cistercian Studio
+# Cistercian Studio — Cistercian Numerals Converter, Calculator & Clock
 
-A Cistercian numeral converter, exact calculator, live clock, and retro Windows desktop widget. Based on the supplied four-corner numeral chart.
+Explore **alternative numbering systems** with a **Cistercian numerals converter**, exact calculator, live clock and retro Windows desktop clock widget. Convert decimal numbers into Cistercian symbols, compare addition, subtraction, multiplication and division in both notations, and display the time and date as Cistercian digits.
+
+The offline web app includes an interactive numeral chart and SVG export. The downloadable Windows clock offers green-on-black phosphor styling, resizing, transparency and optional startup with Windows. Use the converter and symbol key to learn this numeral system, or keep a Cistercian clock on your desktop.
 
 ![Phosphor desktop clock: Cistercian symbols in green on black](dist/widget-phosphor.png)
 
@@ -69,7 +71,9 @@ Then visit `http://127.0.0.1:4173`. No packages need to be installed.
 - Watch a live clock and calendar in London, UTC, or device time.
 - Download the Windows desktop widget.
 
-## Number conventions
+## How Cistercian numerals work
+
+A single Cistercian glyph combines four place values around a vertical stem to represent a number from 1 to 9,999. This project also provides an extension for larger numbers, making it useful for exploring alternative number systems beyond the original four-place range.
 
 Units occupy the top right; tens the top left; hundreds the bottom right; thousands the bottom left. The digit-six mark is detached from the stem, matching the reference.
 
